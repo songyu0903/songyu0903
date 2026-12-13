@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://songyu0903.github.io/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-hero.png">
-      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-hero.gif" width="100%" alt="Opt.sy · 组合优化与机器学习。一个旋转的图结构中，光点沿节点巡回。">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-cover-v2.png">
+      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-cover-v2.gif" width="100%" alt="Opt.sy · 从约束到决策。组合优化与机器学习。二分图用增广路逐步建立四组匹配。">
     </picture>
   </a>
 </p>
@@ -15,37 +15,64 @@
   &nbsp;·&nbsp; <a href="https://songyu0903.github.io/index.xml">RSS</a>
 </p>
 
-我是数学专业硕士研究生，研究方向是 **组合优化与机器学习**。我关注离散问题怎样建模、算法为什么有效，以及预测能否改善实际决策。
+我是数学专业硕士研究生，研究**组合优化与机器学习**。这里收录我对离散模型、算法保证和学习辅助决策的阅读笔记，也记录用 LaTeX、TikZ 和 Matplotlib 表达数学与实验结果的方法。
 
-## 研究方向
+## 算法动图
 
-- **[供应链优化](https://songyu0903.github.io/research/supply-chain/)** · 库存决策、需求截断与供应中断
-- **[机器学习](https://songyu0903.github.io/research/machine-learning/)** · 用实例特征辅助选择求解器，衡量相对简单基线的收益
-- **[排序与调度](https://songyu0903.github.io/research/scheduling/)** · 作业次序、机器容量与共享资源约束
-- **[动态规划](https://songyu0903.github.io/research/dynamic-programming/)** · 怎样定义状态和转移，计算边界与复杂度
-- **[旅行商问题（TSP）](https://songyu0903.github.io/research/tsp/)** · 子集动态规划、路线质量与预测保证
+点击动图可打开对应的推导和算例。
 
 <p align="center">
-  <a href="https://songyu0903.github.io/research/tsp/">
+  <a href="https://songyu0903.github.io/notes/dag-shortest-path/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-tsp.png">
-      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-tsp.gif" width="100%" alt="旅行商问题示意。一条经过八个节点并返回起点的闭合巡回。">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-dag.png">
+      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-dag.gif" width="100%" alt="动态规划。在有向无环图上逐步更新最短路。">
     </picture>
   </a>
 </p>
 
+<p align="center">
+  <a href="https://songyu0903.github.io/notes/earliest-due-date/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-schedule.png">
+      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-schedule.gif" width="100%" alt="排序与调度。按交期从早到晚安排单机作业，并在甘特图上推进时间。">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://songyu0903.github.io/notes/held-karp-tsp/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-tsp.png">
+      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-tsp.gif" width="100%" alt="旅行商问题。一条经过八个节点并返回起点的闭合巡回。">
+    </picture>
+  </a>
+</p>
+
+## 研究方向
+
+[供应链优化](https://songyu0903.github.io/research/supply-chain/) · [机器学习](https://songyu0903.github.io/research/machine-learning/) · [排序与调度](https://songyu0903.github.io/research/scheduling/) · [动态规划](https://songyu0903.github.io/research/dynamic-programming/) · [旅行商问题](https://songyu0903.github.io/research/tsp/)
+
+<details>
+<summary>展开五个方向的入门算例</summary>
+
+- [单周期库存，为什么要看需求分位数](https://songyu0903.github.io/notes/inventory-critical-fractile/)
+- [让模型为每个实例选求解器](https://songyu0903.github.io/notes/algorithm-selection/)
+- [单机排程怎么压低最大延误](https://songyu0903.github.io/notes/earliest-due-date/)
+- [从最后一条边推导 DAG 最短路](https://songyu0903.github.io/notes/dag-shortest-path/)
+- [旅行商问题的子集动态规划](https://songyu0903.github.io/notes/held-karp-tsp/)
+
+</details>
+
 ## 近期论文阅读
 
-- [只看见销量时，随机补货怎样帮助学习需求](https://songyu0903.github.io/notes/paper-censored-newsvendor-2026/)
-- [设备空闲却不能开机，峰值功率约束下的车间调度](https://songyu0903.github.io/notes/paper-peak-power-job-shop-2026/)
-- [全点对最短路的递推，为什么要比较两边的度数](https://songyu0903.github.io/notes/reading-dag-all-pairs-essential-edges/)
-- [从边概率到整条路线，带预测保证的旅行商算法](https://songyu0903.github.io/notes/paper-tsp-heatmap-guarantee-2026/)
+- [库存学习 · 只看见销量时，随机补货怎样帮助学习需求](https://songyu0903.github.io/notes/paper-censored-newsvendor-2026/)
+- [车间排程 · 设备空闲却不能开机，峰值功率怎样约束排程](https://songyu0903.github.io/notes/paper-peak-power-job-shop-2026/)
+- [动态规划 · 全点对最短路为什么要比较两边的度数](https://songyu0903.github.io/notes/reading-dag-all-pairs-essential-edges/)
+- [机器学习与 TSP · 怎样从边概率得到带保证的巡回](https://songyu0903.github.io/notes/paper-tsp-heatmap-guarantee-2026/)
 
 ## 排版与科研绘图
 
-我用 LaTeX 整理数学推导，用 TikZ 表达状态和约束，也记录怎样让实验图可以复做。
-
-[LaTeX 公式排版](https://songyu0903.github.io/writing/latex-equation-alignment/) · [TikZ 节点与连线图](https://songyu0903.github.io/writing/tikz-node-edge-diagrams/) · [Matplotlib 实验结果图](https://songyu0903.github.io/writing/reproducible-matplotlib-result-figures/)
+[LaTeX 多行公式](https://songyu0903.github.io/writing/latex-equation-alignment/) · [LaTeX 并排插图](https://songyu0903.github.io/writing/latex-publication-figures/) · [TikZ 节点与连线](https://songyu0903.github.io/writing/tikz-node-edge-diagrams/) · [Matplotlib 实验结果图](https://songyu0903.github.io/writing/reproducible-matplotlib-result-figures/)
 
 ## GitHub 贡献
 
