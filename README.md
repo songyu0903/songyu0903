@@ -1,46 +1,58 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="从离散结构到学到的决策" />
-</div>
-
 <p align="center">
-  <a href="https://songyu0903.github.io"><img src="https://img.shields.io/badge/%E4%B8%BB%E9%A1%B5-Y.S-0ea5e9?style=flat-square&labelColor=0b1220" alt="homepage" /></a>
-  <a href="https://songyu0903.github.io/index.xml"><img src="https://img.shields.io/badge/RSS-%E8%AE%A2%E9%98%85-f59e0b?style=flat-square&labelColor=0b1220&logo=rss&logoColor=white" alt="rss" /></a>
-  <img src="https://komarev.com/ghpvc/?username=songyu0903&label=Views&color=0ea5e9&style=flat-square" alt="views" />
+  <a href="https://songyu0903.github.io/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-hero.png">
+      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-hero.gif" width="100%" alt="Opt.sy · 组合优化与机器学习。一个旋转的图结构中，光点沿节点巡回。">
+    </picture>
+  </a>
 </p>
 
-## 关于
+<p align="center">
+  <strong><a href="https://songyu0903.github.io/">学术主页 ↗</a></strong>
+  &nbsp;·&nbsp; <a href="https://songyu0903.github.io/research/">研究方向</a>
+  &nbsp;·&nbsp; <a href="https://songyu0903.github.io/notes/">研究笔记</a>
+  &nbsp;·&nbsp; <a href="https://songyu0903.github.io/writing/">排版与绘图</a>
+  &nbsp;·&nbsp; <a href="https://songyu0903.github.io/index.xml">RSS</a>
+</p>
 
-数学专业硕士研究生，方向是**组合优化**与**机器学习**。一边做离散优化问题的建模、算法与复杂度，一边读统计学习理论与学习型优化。
-
-> 比起单独追求预测精度，我更关心方法能给出什么可验证的保证：近似比、泛化界，或者决策损失的界。
+我是数学专业硕士研究生，研究方向是 **组合优化与机器学习**。我关注离散问题怎样建模、算法为什么有效，以及预测能否改善实际决策。
 
 ## 研究方向
 
-| 组合优化 | 统计学习理论 | 学习型优化 |
-| :-- | :-- | :-- |
-| 整数规划建模、近似算法、对偶与松弛 | 泛化界、稳定性、样本复杂度 | 用模型替代求解器里的决策环节 |
-
-## 工具
+- **[供应链优化](https://songyu0903.github.io/research/supply-chain/)** · 库存决策、需求截断与供应中断
+- **[机器学习](https://songyu0903.github.io/research/machine-learning/)** · 用实例特征辅助选择求解器，衡量相对简单基线的收益
+- **[排序与调度](https://songyu0903.github.io/research/scheduling/)** · 作业次序、机器容量与共享资源约束
+- **[动态规划](https://songyu0903.github.io/research/dynamic-programming/)** · 怎样定义状态和转移，计算边界与复杂度
+- **[旅行商问题（TSP）](https://songyu0903.github.io/research/tsp/)** · 子集动态规划、路线质量与预测保证
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,matlab,latex,cpp,cs,git,obsidian,vscode&perline=8" alt="toolbox" />
+  <a href="https://songyu0903.github.io/research/tsp/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-tsp.png">
+      <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/main/assets/profile-tsp.gif" width="100%" alt="旅行商问题示意。一条经过八个节点并返回起点的闭合巡回。">
+    </picture>
+  </a>
 </p>
 
-## 在做
+## 近期论文阅读
 
-| 项目 | 说明 |
-| :-- | :-- |
-| [**songyu0903.github.io**](https://songyu0903.github.io) | 个人站 · 研究方向、论文笔记、推导记录（Hugo + KaTeX） |
-| [**LogitechBatteryTray**](https://github.com/songyu0903/LogitechBatteryTray) | C# 托盘小程序 · 环形图标显示罗技鼠标电量 |
+- [只看见销量时，随机补货怎样帮助学习需求](https://songyu0903.github.io/notes/paper-censored-newsvendor-2026/)
+- [设备空闲却不能开机，峰值功率约束下的车间调度](https://songyu0903.github.io/notes/paper-peak-power-job-shop-2026/)
+- [全点对最短路的递推，为什么要比较两边的度数](https://songyu0903.github.io/notes/reading-dag-all-pairs-essential-edges/)
+- [从边概率到整条路线，带预测保证的旅行商算法](https://songyu0903.github.io/notes/paper-tsp-heatmap-guarantee-2026/)
 
-## 贡献
+## 排版与科研绘图
+
+我用 LaTeX 整理数学推导，用 TikZ 表达状态和约束，也记录怎样让实验图可以复做。
+
+[LaTeX 公式排版](https://songyu0903.github.io/writing/latex-equation-alignment/) · [TikZ 节点与连线图](https://songyu0903.github.io/writing/tikz-node-edge-diagrams/) · [Matplotlib 实验结果图](https://songyu0903.github.io/writing/reproducible-matplotlib-result-figures/)
+
+## GitHub 贡献
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/main/profile-3d-contrib/profile-green.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/songyu0903/songyu0903/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/songyu0903/songyu0903/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub 贡献日历。">
   </picture>
 </p>
-
-<p align="center"><sub>贡献贪吃蛇由 GitHub Actions 每日自动生成</sub></p>
